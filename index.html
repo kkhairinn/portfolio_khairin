@@ -1,0 +1,1575 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Professional Portfolio of Khairin Nadjwani Binti Kamal, Systems Management Specialist and Web Developer. Seeking 24-Weeks Internship (Sept 2026 - Feb 2027) to gain industry experience.">
+  <meta name="author" content="Khairin Nadjwani Binti Kamal">
+  <title>Khairin Nadjwani | Systems Management Specialist Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* --- Premium Interactive Overrides --- */
+    :root {
+      --glow-pink: 0 10px 30px rgba(255, 77, 109, 0.25);
+      --glow-pink-strong: 0 15px 40px rgba(255, 77, 109, 0.45);
+    }
+
+    /* Cursor Follower Glow */
+    .cursor-follower {
+      position: fixed;
+      width: 320px;
+      height: 320px;
+      background: radial-gradient(circle, rgba(255, 77, 109, 0.07) 0%, rgba(255, 77, 109, 0) 70%);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      mix-blend-mode: screen;
+      transition: transform 0.1s cubic-bezier(0.25, 1, 0.5, 1);
+      display: none;
+    }
+
+    body.dark-theme .cursor-follower {
+      background: radial-gradient(circle, rgba(255, 92, 124, 0.1) 0%, rgba(255, 92, 124, 0) 70%);
+    }
+
+    @media (pointer: fine) {
+      .cursor-follower {
+        display: block;
+      }
+    }
+
+    /* Scroll Reveal animations */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 1s cubic-bezier(0.25, 1, 0.5, 1), transform 1s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    .reveal-on-scroll.revealed {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Enhanced Cards Hover transitions */
+    .project-card,
+    .stat-card,
+    .timeline-content,
+    .experience-card,
+    .lang-card,
+    .prof-card {
+      transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), box-shadow 0.4s cubic-bezier(0.25, 1, 0.5, 1), border-color 0.4s cubic-bezier(0.25, 1, 0.5, 1) !important;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px) scale(1.01) !important;
+      box-shadow: var(--glow-pink) !important;
+      border-color: var(--accent-primary) !important;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-8px) !important;
+      box-shadow: var(--glow-pink) !important;
+      border-color: var(--accent-primary) !important;
+    }
+
+    .experience-card:hover {
+      transform: translateY(-4px) !important;
+      box-shadow: var(--glow-pink) !important;
+      border-color: var(--accent-primary) !important;
+    }
+
+    /* Dynamic Typing Cursor */
+    .typing-cursor {
+      display: inline-block;
+      width: 3px;
+      background-color: var(--accent-primary);
+      margin-left: 6px;
+      animation: typing-blink 0.8s infinite;
+    }
+
+    @keyframes typing-blink {
+      50% {
+        opacity: 0;
+      }
+    }
+
+    /* Skill progress bar loading state */
+    .skill-bar {
+      width: 0% !important;
+      transition: width 1.5s cubic-bezier(0.25, 1, 0.5, 1) !important;
+    }
+
+    /* Dynamic Float Particles inside Hero */
+    .hero-particles {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .hero-particle {
+      position: absolute;
+      background: var(--accent-primary);
+      border-radius: 50%;
+      opacity: 0.12;
+      animation: particle-floating 12s linear infinite;
+    }
+
+    @keyframes particle-floating {
+      0% {
+        transform: translateY(110vh) translateX(0) scale(1);
+        opacity: 0;
+      }
+
+      10% {
+        opacity: 0.15;
+      }
+
+      90% {
+        opacity: 0.15;
+      }
+
+      100% {
+        transform: translateY(-10vh) translateX(40px) scale(1.4);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+
+<body class="light-theme">
+  <!-- Blurry Ambient Background Blobs -->
+  <div class="blob-container">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header class="glass-header">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-accent">KHAIRIN</span><span class="logo-sub">.PORTFOLIO</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <ul>
+          <li><a href="#about" class="nav-link">About Me</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link nav-btn-contact">Contact Me</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle Theme">
+          <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2">
+            <circle cx="12" cy="12" r="4" />
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2">
+            <path d="M12 3a6.36 6.36 0 0 0-3.4 9 6.36 6.36 0 0 0 9 3.4 9 9 0 1 1-5.6-12.4Z" />
+          </svg>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="icon-btn mobile-only" aria-label="Open Menu">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2">
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="6" x2="20" y2="6" />
+            <line x1="4" y1="18" x2="20" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="tag-badge">
+            <span class="pulse-dot"></span>
+            Available for Internship (1 Sep 2026 - 12 Feb 2027)
+          </div>
+          <h1 class="hero-title">
+            Hello! My name is <br>
+            <span class="highlight">Khairin Nadjwani</span>.
+          </h1>
+          <p class="hero-subtitle">
+            I am a 22-year-old <strong>Information Systems Management</strong> student at UiTM Kelantan. I specialize in
+            database systems, web development, and UX/UI design, focused on building efficient digital solutions.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Projects</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            <a href="KHAIRIN RESUME.pdf" target="_blank" class="btn btn-tertiary">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>View Resume</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-card-container">
+            <!-- Frame styled image -->
+            <div class="profile-img-frame">
+              <img src="profile.jpg" alt="Khairin Nadjwani Binti Kamal" class="profile-img">
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scrolldown">
+        <a href="#about" class="scroll-indicator" aria-label="Scroll to About Me">
+          <span class="mouse">
+            <span class="wheel"></span>
+          </span>
+          <span class="arrow-down"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Profile / About Section -->
+    <section id="about" class="about-section reveal-on-scroll">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Profile Summary</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="about-grid-interactive">
+          <!-- Left Column: Biography & Competencies -->
+          <div class="bio-column">
+            <div class="bio-text-card glass-card">
+              <span class="bio-greeting">Systems Management & Code</span>
+              <h3 class="bio-heading">Hello, my name is Khairin Nadjwani.</h3>
+              <p class="lead-text">
+                I am a Bachelor of Information Science (Hons.) in Information Systems Management student at Universiti
+                Teknologi MARA (UiTM), majoring in Systems Management. I am currently seeking a 24-week internship
+                placement from 1 September 2026 to 12 February 2027.
+              </p>
+              <p>
+                I specialize in database administration, systems design, web script development (C++, Java, PHP,
+                HTML/CSS), and interactive UX/UI prototyping. I build systems that are efficient, secure, and
+                user-friendly, and am eager to apply my skills to real-world IT and business challenges.
+              </p>
+            </div>
+
+            <!-- Quick Stats Summary -->
+            <div class="profile-stats-row">
+              <div class="profile-stat-badge glass-card">
+                <span class="stat-number stat-count" data-target="3.85">0.00</span>
+                <span class="stat-label">Bachelor CGPA</span>
+              </div>
+              <div class="profile-stat-badge glass-card">
+                <span class="stat-number stat-count" data-target="3.52">0.00</span>
+                <span class="stat-label">Diploma CGPA</span>
+              </div>
+              <div class="profile-stat-badge glass-card">
+                <span class="stat-number stat-count" data-target="24">0</span>
+                <span class="stat-label">Duration (Weeks)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Developer Workstation -->
+          <div class="workstation-column">
+            <div class="dev-workstation glass-card">
+              <div class="workstation-header">
+                <div class="window-controls">
+                  <span class="dot dot-close"></span>
+                  <span class="dot dot-minimize"></span>
+                  <span class="dot dot-expand"></span>
+                </div>
+                <div class="workstation-tabs">
+                  <button class="workstation-tab active" data-file="profile">
+                    <svg class="file-icon icon-json" xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                      <polyline points="14 2 14 8 20 8" />
+                    </svg>
+                    profile.json
+                  </button>
+                  <button class="workstation-tab" data-file="skills">
+                    <svg class="file-icon icon-js" xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                      <polyline points="14 2 14 8 20 8" />
+                    </svg>
+                    skills.js
+                  </button>
+                  <button class="workstation-tab" data-file="terminal">
+                    <svg class="file-icon icon-terminal" xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+                      viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="4 17 10 11 4 5" />
+                      <line x1="12" y1="19" x2="20" y2="19" />
+                    </svg>
+                    terminal.sh
+                  </button>
+                </div>
+                <div class="workstation-lang" id="workstation-lang-indicator">JSON</div>
+              </div>
+
+              <div class="workstation-body">
+                <!-- File 1: profile.json -->
+                <div class="file-content active" id="file-profile">
+                  <div class="code-editor">
+                    <div class="line-numbers">
+                      <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span>
+                    </div>
+                    <pre><code>{
+  <span class="code-property">"name"</span>: <span class="code-string">"Khairin Nadjwani"</span>,
+  <span class="code-property">"role"</span>: <span class="code-string">"Systems Management Specialist"</span>,
+  <span class="code-property">"age"</span>: <span class="code-number">22</span>,
+  <span class="code-property">"education"</span>: {
+    <span class="code-property">"university"</span>: <span class="code-string">"UiTM Machang"</span>,
+    <span class="code-property">"major"</span>: <span class="code-string">"Information Systems Management"</span>,
+    <span class="code-property">"cgpa"</span>: <span class="code-number">3.85</span>
+  },
+  <span class="code-property">"internship"</span>: {
+    <span class="code-property">"status"</span>: <span class="code-string">"Actively Seeking Placement"</span>,
+    <span class="code-property">"dates"</span>: <span class="code-string">"01 Sep 2026 - 12 Feb 2027"</span>,
+    <span class="code-property">"duration_weeks"</span>: <span class="code-number">24</span>
+  }
+}</code></pre>
+                  </div>
+                </div>
+
+                <!-- File 2: skills.js -->
+                <div class="file-content" id="file-skills">
+                  <div class="code-editor">
+                    <div class="line-numbers">
+                      <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span>
+                    </div>
+                    <pre><code><span class="code-keyword">const</span> <span class="code-variable">coreSkills</span> = {
+  <span class="code-property">languages</span>: [<span class="code-string">"C++"</span>, <span class="code-string">"Java"</span>, <span class="code-string">"PHP"</span>, <span class="code-string">"HTML/CSS"</span>, <span class="code-string">"SQL"</span>],
+  <span class="code-property">design</span>: [<span class="code-string">"UX/UI Prototyping"</span>, <span class="code-string">"Figma"</span>, <span class="code-string">"Canva"</span>],
+  <span class="code-property">management</span>: [<span class="code-string">"Systems Planning"</span>, <span class="code-string">"MS Project"</span>, <span class="code-string">"Data Analytics"</span>],
+  <span class="code-property">frameworks</span>: [<span class="code-string">"Laragon"</span>, <span class="code-string">"XAMPP"</span>, <span class="code-string">"Power BI"</span>]
+};
+
+// Recruiter interest trigger
+if (recruiter.lookingForIntern) {
+  hire(coreSkills);
+}</code></pre>
+                  </div>
+                </div>
+
+                <!-- File 3: terminal.sh -->
+                <div class="file-content" id="file-terminal">
+                  <div class="terminal-window" id="terminal-window-container">
+                    <div class="terminal-output" id="terminal-output">
+                      <div class="terminal-line text-muted">Initialize Khairin Nadjwani Shell (v1.0.0)...</div>
+                      <div class="terminal-line text-muted">Type 'help' to view all available commands.</div>
+                      <div class="terminal-line">&nbsp;</div>
+                    </div>
+                    <div class="terminal-input-row">
+                      <span class="terminal-prompt">khairin@uitm:~$</span>
+                      <input type="text" class="terminal-input" id="terminal-input" autocomplete="off"
+                        spellcheck="false" placeholder="Type a command...">
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education-section reveal-on-scroll">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Education</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Education Item 1 -->
+          <div class="timeline-item timeline-left">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">March 2025 - Present</span>
+              <h3 class="timeline-title">Bachelor of Information Science (Hons.) Information Systems Management</h3>
+              <h4 class="timeline-institution">UNIVERSITI TEKNOLOGI MARA</h4>
+              <div class="timeline-meta">
+                <span class="meta-item location">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  Machang, Kelantan
+                </span>
+                <span class="meta-item gpa">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <polygon
+                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                  </svg>
+                  CGPA: 3.85
+                </span>
+              </div>
+              <p class="timeline-desc">
+                Specialized focus on Systems Management. Developed deep understanding of IT infrastructures and web
+                system integrations.
+              </p>
+              <div class="education-tags">
+                <span class="edu-tag">Systems Design & Development</span>
+                <span class="edu-tag">Data Analytics</span>
+                <span class="edu-tag">User Experience (UX/UI)</span>
+                <span class="edu-tag">Decision Support Systems</span>
+                <span class="edu-tag">Data Center Operations</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Item 2 -->
+          <div class="timeline-item timeline-right">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">Oct 2022 - Feb 2025</span>
+              <h3 class="timeline-title">Diploma in Information Management</h3>
+              <h4 class="timeline-institution">UNIVERSITI TEKNOLOGI MARA</h4>
+              <div class="timeline-meta">
+                <span class="meta-item location">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  Segamat, Johor
+                </span>
+                <span class="meta-item gpa">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2">
+                    <polygon
+                      points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                  </svg>
+                  CGPA: 3.52
+                </span>
+              </div>
+              <p class="timeline-desc">
+                Built core foundation in information systems, relational databases, web scripting, and archival
+                compliance.
+              </p>
+              <div class="education-tags">
+                <span class="edu-tag">Information Systems</span>
+                <span class="edu-tag">Web Design</span>
+                <span class="edu-tag">Database Administration</span>
+                <span class="edu-tag">Business Reporting</span>
+                <span class="edu-tag">Archives Management</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience Section -->
+    <section id="experience" class="experience-section reveal-on-scroll">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Work Experiences</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="experience-card glass-card">
+          <div class="experience-header">
+            <div class="job-meta">
+              <img src="p10.jpg" alt="P10 Logo" class="company-badge">
+              <div>
+                <h3 class="job-title">Internship Trainee</h3>
+                <h4 class="company-name">P10 Holdings Sdn. Bhd.</h4>
+              </div>
+            </div>
+            <div class="date-location">
+              <span class="job-date">Aug 2024 - Sept 2024</span>
+              <span class="job-location">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                Puchong, Selangor
+              </span>
+            </div>
+          </div>
+
+          <ul class="experience-details">
+            <li>
+              <div class="bullet-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <p>Developed and assisted in creating inventory management systems to improve operational efficiency and
+                data organization.</p>
+            </li>
+            <li>
+              <div class="bullet-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <p>Provided insights and support for Social Media Marketing strategies within the BFSI (Banking, Financial
+                Services, and Insurance) sector.</p>
+            </li>
+            <li>
+              <div class="bullet-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2">
+                  <polyline points="20 6 9 17 4 12" />
+                </svg>
+              </div>
+              <p>Delivered and participated in multiple presentations, enhancing communication, presentation, and
+                professional interpersonal skills.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section reveal-on-scroll">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills & Capabilities</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="skills-tabs-container">
+          <div class="skills-tabs">
+            <button class="tab-btn active" data-tab="technical">Technical Skills</button>
+            <button class="tab-btn" data-tab="tools">Software & Tools</button>
+            <button class="tab-btn" data-tab="professional">Professional Skills</button>
+            <button class="tab-btn" data-tab="languages">Languages</button>
+          </div>
+
+          <div class="tab-content active" id="technical">
+            <div class="skills-grid">
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">HTML/CSS</span>
+                  <span class="skill-percent">95%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar" data-width="95%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">PHP Development</span>
+                  <span class="skill-percent">85%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar" data-width="85%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">MySQL Database</span>
+                  <span class="skill-percent">88%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar" data-width="88%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">C++ Programming</span>
+                  <span class="skill-percent">78%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar" data-width="78%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Java Programming</span>
+                  <span class="skill-percent">75%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar" data-width="75%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">UX/UI Design (Figma)</span>
+                  <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar" data-width="90%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Data Analytics & Visualization</span>
+                  <span class="skill-percent">86%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar" data-width="86%"></div>
+                </div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info">
+                  <span class="skill-name">Project Management Planning (Gantt/Network)</span>
+                  <span class="skill-percent">92%</span>
+                </div>
+                <div class="skill-bar-bg">
+                  <div class="skill-bar" data-width="92%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-content" id="tools">
+            <div class="tools-grid">
+              <div class="tool-pill glass-card">
+                <span class="tool-cat">Data Visualization</span>
+                <h3>Power BI</h3>
+              </div>
+              <div class="tool-pill glass-card">
+                <span class="tool-cat">Local Servers</span>
+                <h3>XAMPP & Laragon</h3>
+              </div>
+              <div class="tool-pill glass-card">
+                <span class="tool-cat">Code Editors</span>
+                <h3>Visual Studio Code</h3>
+              </div>
+              <div class="tool-pill glass-card">
+                <span class="tool-cat">Relational Database</span>
+                <h3>MySQL</h3>
+              </div>
+              <div class="tool-pill glass-card">
+                <span class="tool-cat">Project Planning</span>
+                <h3>Microsoft Project</h3>
+              </div>
+              <div class="tool-pill glass-card">
+                <span class="tool-cat">Office Suite</span>
+                <h3>Microsoft Office Suite</h3>
+              </div>
+              <div class="tool-pill glass-card">
+                <span class="tool-cat">Design & Prototyping</span>
+                <h3>Canva & Figma</h3>
+              </div>
+              <div class="tool-pill glass-card">
+                <span class="tool-cat">AI & Research Tools</span>
+                <h3>NotebookLM, Claude & Antigravity</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-content" id="professional">
+            <div class="prof-skills-grid">
+              <div class="prof-card glass-card">
+                <h3>Communication & Presentation Skills</h3>
+                <p>Skilled in delivering systems design reviews, project briefings, and communicating technical layouts
+                  to non-technical stakeholders.</p>
+              </div>
+              <div class="prof-card glass-card">
+                <h3>Teamwork, Leadership & Interpersonal Collaboration</h3>
+                <p>Experienced in lead developer roles, organizing group task delegations, and coordinating
+                  cross-functional team projects.</p>
+              </div>
+              <div class="prof-card glass-card">
+                <h3>Analytical Thinking & Problem Solving</h3>
+                <p>Strong ability to model database diagrams, troubleshoot web errors, and streamline systems processes
+                  for maximum efficiency.</p>
+              </div>
+              <div class="prof-card glass-card">
+                <h3>Critical Thinking & Decision Making</h3>
+                <p>Capable of evaluating system architectures, planning system capabilities, and applying decision
+                  theory structures.</p>
+              </div>
+              <div class="prof-card glass-card">
+                <h3>Time Management & Organizational Skills</h3>
+                <p>Expertise in scheduling development sprints, using network diagrams, Gantt charts, and managing
+                  project milestones.</p>
+              </div>
+              <div class="prof-card glass-card">
+                <h3>Adaptability & Fast Learning Ability</h3>
+                <p>Quick to adjust to new software frameworks, server environments, and analytical project
+                  methodologies.</p>
+              </div>
+              <div class="prof-card glass-card">
+                <h3>Attention to Detail & Documentation Skills</h3>
+                <p>Dedicated to writing clean, organized source code, detailed user guides, system test plans, and
+                  database design papers.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-content" id="languages">
+            <div class="languages-flex">
+              <div class="lang-card glass-card">
+                <div class="lang-circle">
+                  <svg viewBox="0 0 36 36" class="circular-chart">
+                    <path class="circle-bg"
+                      d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                    <path class="circle-fill" stroke-dasharray="100, 100"
+                      d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                  </svg>
+                  <div class="lang-text">Native</div>
+                </div>
+                <h3>Malay</h3>
+                <span>Native Proficiency</span>
+              </div>
+              <div class="lang-card glass-card">
+                <div class="lang-circle">
+                  <svg viewBox="0 0 36 36" class="circular-chart">
+                    <path class="circle-bg"
+                      d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                    <path class="circle-fill" stroke-dasharray="95, 100"
+                      d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                  </svg>
+                  <div class="lang-text">Fluent</div>
+                </div>
+                <h3>English</h3>
+                <span>Full Professional Proficiency</span>
+              </div>
+              <div class="lang-card glass-card">
+                <div class="lang-circle">
+                  <svg viewBox="0 0 36 36" class="circular-chart">
+                    <path class="circle-bg"
+                      d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                    <path class="circle-fill" stroke-dasharray="35, 100"
+                      d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                  </svg>
+                  <div class="lang-text">Basic</div>
+                </div>
+                <h3>Arabic</h3>
+                <span>Basic Proficiency</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section reveal-on-scroll">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Academic Projects</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Project Grid -->
+        <div class="projects-grid" id="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card glass-card" data-category="systems" data-project-id="hr-system">
+            <div class="project-img-placeholder">
+              <img src="project1.png" alt="HR Management System" class="project-img">
+              <span class="proj-badge">Final Year Project</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">HR Management System</h3>
+              <p class="project-summary">Designed and developed an HR Management System focused on E-Leave and Travel
+                Warrant management to streamline employee leave applications and workflows.</p>
+              <div class="project-tags">
+                <span>HTML/CSS</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>Java</span>
+              </div>
+              <button class="btn btn-card-action">View Details</button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card glass-card" data-category="systems" data-project-id="machino">
+            <div class="project-img-placeholder">
+              <img src="project2.png" alt="Machino Web & DB System" class="project-img">
+              <span class="proj-badge">System Development</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Machino Web & DB System</h3>
+              <p class="project-summary">Developed a website and database system featuring rewards management and
+                inventory tracking modules to improve tracking efficiency.</p>
+              <div class="project-tags">
+                <span>HTML/CSS</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>Java</span>
+              </div>
+              <button class="btn btn-card-action">View Details</button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card glass-card" data-category="planning" data-project-id="velvet-pm">
+            <div class="project-img-placeholder">
+              <img src="project3.png" alt="Velvet Venity: System Planning" class="project-img">
+              <span class="proj-badge">Project Management</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Velvet Venity: Project Planning</h3>
+              <p class="project-summary">Managed and planned a system development project using Gantt charts and Network
+                diagrams to ensure timely milestones execution.</p>
+              <div class="project-tags">
+                <span>MS Project</span>
+                <span>Gantt Chart</span>
+                <span>Timeline Planning</span>
+              </div>
+              <button class="btn btn-card-action">View Details</button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card glass-card" data-category="systems" data-project-id="velvet-inventory">
+            <div class="project-img-placeholder">
+              <img src="project4.png" alt="Velvet Venity: Inventory System" class="project-img">
+              <span class="proj-badge">Inventory Systems</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Velvet Venity: Inventory System</h3>
+              <p class="project-summary">Built a desktop stock monitoring system supporting updates, database
+                synchronization, and admin reporting functions.</p>
+              <div class="project-tags">
+                <span>HTML/CSS</span>
+                <span>PHP</span>
+                <span>MySQL</span>
+                <span>Java</span>
+              </div>
+              <button class="btn btn-card-action">View Details</button>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card glass-card" data-category="data" data-project-id="travel-analytics">
+            <div class="project-img-placeholder">
+              <img src="project5.png" alt="Traveler Behavior Analysis" class="project-img">
+              <span class="proj-badge">Data Analytics</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Traveler Behavior Analysis</h3>
+              <p class="project-summary">Conducted traveler demographic behavior analytics. Performed cleaning and
+                visualization using Power BI to build dashboards.</p>
+              <div class="project-tags">
+                <span>Power BI</span>
+                <span>Data Transformation</span>
+                <span>Visualization</span>
+              </div>
+              <button class="btn btn-card-action">View Details</button>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card glass-card" data-category="data" data-project-id="sunway-go">
+            <div class="project-img-placeholder">
+              <img src="project6.png" alt="SunwayGo Campus Navigation" class="project-img">
+              <span class="proj-badge">UX/UI Prototype</span>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">SunwayGo Campus Navigation</h3>
+              <p class="project-summary">Designed user flows, wireframes, and interactive mobile application prototypes
+                in Figma to guide campus visitors.</p>
+              <div class="project-tags">
+                <span>Figma</span>
+                <span>Canva</span>
+                <span>UX Research</span>
+                <span>Prototyping</span>
+              </div>
+              <button class="btn btn-card-action">View Details</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section reveal-on-scroll">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-solo-card glass-card">
+          <div class="contact-solo-header">
+            <h3>Connect with Me</h3>
+            <p>I am actively seeking an internship opportunity starting from 1 September 2026 to 12 February 2027.
+              Please feel free to reach out to discuss potential projects, job roles, or technical questions.</p>
+          </div>
+          <div class="contact-info-row">
+            <!-- Email -->
+            <div class="contact-info-block">
+              <div class="contact-block-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div class="contact-block-text">
+                <span class="contact-block-label">Email</span>
+                <a href="mailto:kkhairinadj@gmail.my" class="contact-block-value">kkhairinadj@gmail.my</a>
+              </div>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="contact-info-block">
+              <div class="contact-block-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <div class="contact-block-text">
+                <span class="contact-block-label">Phone</span>
+                <a href="tel:+60198110773" class="contact-block-value">+6019-8110773</a>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-info-block">
+              <div class="contact-block-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div class="contact-block-text">
+                <span class="contact-block-label">Location</span>
+                <span class="contact-block-value">Puchong, Selangor</span>
+              </div>
+            </div>
+
+            <!-- LinkedIn -->
+            <div class="contact-info-block">
+              <div class="contact-block-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                  stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </div>
+              <div class="contact-block-text">
+                <span class="contact-block-label">LinkedIn</span>
+                <a href="www.linkedin.com/in/khairin-nadjwani-2b494525a" target="_blank" rel="noopener noreferrer"
+                  class="contact-block-value">linkedin.com/in/khairin-nadjwani</a>
+              </div>
+            </div>
+          </div>
+        </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-glow-bar"></div>
+    <div class="container footer-grid">
+      <!-- Col 1: Brand & Socials -->
+      <div class="footer-col brand-col">
+        <a href="#" class="logo footer-logo">
+          <span class="logo-accent">KHAIRIN</span><span class="logo-sub">.PORTFOLIO</span>
+        </a>
+        <p class="footer-bio">
+          Information Systems Management Specialist. Bridging database engineering, systems design, and interactive UX
+          design to deliver premium digital solutions.
+        </p>
+        <div class="footer-socials">
+          <a href="www.linkedin.com/in/khairin-nadjwani-2b494525a" target="_blank" rel="noopener noreferrer"
+            class="social-circle" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+              <rect x="2" y="9" width="4" height="12" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a href="mailto:kkhairinadj@gmail.com" class="social-circle" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+          </a>
+          <a href="tel:+60198110773" class="social-circle" aria-label="Phone">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Col 2: Navigation Links -->
+      <div class="footer-col links-col">
+        <h3 class="footer-heading">Navigation</h3>
+        <ul class="footer-nav-list">
+          <li><a href="#about" class="footer-link-item">About Me</a></li>
+          <li><a href="#education" class="footer-link-item">Education</a></li>
+          <li><a href="#experience" class="footer-link-item">Experience</a></li>
+          <li><a href="#skills" class="footer-link-item">Skills</a></li>
+          <li><a href="#projects" class="footer-link-item">Projects</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Contact Info -->
+      <div class="footer-col contact-col">
+        <h3 class="footer-heading">Contact Details</h3>
+        <ul class="footer-contact-list">
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>Puchong, Selangor</span>
+          </li>
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+            <a href="mailto:kkhairinadj@gmail.com">kkhairinadj@gmail.com</a>
+          </li>
+          <li>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <a href="tel:+60198110773">+6019-811 0773</a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Internship Availability Badge -->
+      <div class="footer-col badge-col">
+        <h3 class="footer-heading">Internship Status</h3>
+        <div class="footer-badge glass-card">
+          <div class="badge-status-row">
+            <span class="badge-pulse-dot"></span>
+            <span class="badge-status-text">Seeking Internship</span>
+          </div>
+          <p class="badge-desc">
+            Available for a 24-week placement: <strong>01 Sep 2026 - 12 Feb 2027</strong>.
+          </p>
+          <a href="KHAIRIN RESUME.pdf" target="_blank" class="btn btn-primary btn-block">
+            <span>View CV Profile</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom Row -->
+    <div class="footer-bottom">
+      <div class="container footer-bottom-flex">
+        <p class="copyright">&copy; 2026 Khairin Nadjwani.</p>
+        <button class="back-to-top" id="back-to-top-btn" aria-label="Back to Top">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Modal Overlay -->
+  <div class="modal-overlay" id="project-modal" aria-hidden="true" role="dialog">
+    <div class="modal-container glass-card">
+      <button class="modal-close" id="modal-close-btn" aria-label="Close Modal">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Loaded dynamically by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Success Contact Alert Toast -->
+  <div class="toast" id="toast-success">
+    <div class="toast-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+        stroke="currentColor" stroke-width="2">
+        <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+        <polyline points="22 4 12 14.01 9 11.01" />
+      </svg>
+    </div>
+    <div class="toast-body">
+      <h4>Message Sent Successfully!</h4>
+      <p>Thank you for reaching out. I will get back to you shortly.</p>
+    </div>
+  </div>
+
+  <!-- CV Modal View -->
+  <div class="modal-overlay" id="cv-modal" aria-hidden="true" role="dialog">
+    <div class="modal-container glass-card">
+      <button class="modal-close" id="cv-close-btn" aria-label="Close Modal">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+      <div class="cv-preview-body">
+        <h2>Curriculum Vitae Preview</h2>
+        <div class="section-divider"></div>
+        <p class="cv-download-tip">Click below to print or save a copy of this professional profile summary.</p>
+        <div class="cv-paper">
+          <div class="cv-header">
+            <h1>KHAIRIN NADJWANI BINTI KAMAL</h1>
+            <p class="cv-sub">Bachelor of Information Science (Hons.) | Major in Systems Management</p>
+            <p>Machang, Kelantan | khairin.nadjwani@student.uitm.edu.my | +6019-8110773 |
+              linkedin.com/in/khairin-nadjwani | 22 Years Old</p>
+          </div>
+
+          <div class="cv-section">
+            <h3>Profile Summary</h3>
+            <p>I am a Bachelor of Information Science (Hons.) in Information Systems Management student majoring in
+              Systems Management, currently seeking a 24-weeks internship placement from 1 September 2026 to 12 February
+              2027. Skilled in C++, HTML/CSS, PHP, and MySQL, with knowledge in data analytics, UX/UI, web design,
+              decision theory, gamification, design research, and data center management. Fluent in both English and
+              Malay, with strong communication, teamwork, and analytical problem-solving skills, and committed to
+              gaining professional industry experience while contributing effectively to an Information Technology or
+              Information Systems internship position.</p>
+          </div>
+
+          <div class="cv-section">
+            <h3>Education</h3>
+            <p><strong>Universiti Teknologi Mara, Machang, Kelantan</strong><br>Bachelor of Information Science (Hons.)
+              Information Systems Management | CGPA: 3.85 (March 2025 - Present)</p>
+            <p><strong>Universiti Teknologi Mara, Segamat, Johor</strong><br>Diploma in Information Management | CGPA:
+              3.52 (Oct 2022 - Feb 2025)</p>
+          </div>
+
+          <div class="cv-section">
+            <h3>Professional Experience</h3>
+            <p><strong>P10 Holdings Sdn. Bhd., Puchong, Selangor</strong><br>Internship Trainee (Aug 2024 - Sept
+              2024)<br>
+              - Developed and assisted in creating inventory management systems to improve operational efficiency and
+              data organization.<br>
+              - Provided insights and support for Social Media Marketing strategies within the BFSI (Banking, Financial
+              Services, and Insurance) sector.<br>
+              - Delivered and participated in multiple presentations, enhancing communication, presentation, and
+              professional interpersonal skills.
+            </p>
+          </div>
+
+          <div class="cv-section">
+            <h3>Skills</h3>
+            <p><strong>Technical Skills:</strong> C++, Java, PHP, HTML/CSS, MySQL, Figma, Power BI, Gantt Chart, Network
+              Diagram, Project Planning</p>
+            <p><strong>Professional Skills:</strong> Communication, Teamwork, Leadership, Analytical Problem Solving,
+              Critical Thinking, Decision Making, Time Management, Adaptability, Documentation</p>
+          </div>
+        </div>
+        <div class="cv-actions">
+          <button class="btn btn-primary" onclick="window.print()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 6 2 18 2 18 9" />
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+              <rect x="6" y="14" width="12" height="8" />
+            </svg>
+            <span>Print Resume</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Javascript -->
+  <script src="script.js"></script>
+  <!-- Interactive JS Enhancements -->
+  <div class="cursor-follower" id="cursor-follower"></div>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Mouse Follower Glow
+      const follower = document.getElementById('cursor-follower');
+      if (follower) {
+        document.addEventListener('mousemove', (e) => {
+          follower.style.left = e.clientX + 'px';
+          follower.style.top = e.clientY + 'px';
+        });
+      }
+
+      // 2. Hero Typing Effect
+      const typedTarget = document.querySelector('#hero .highlight');
+      if (typedTarget) {
+        typedTarget.id = 'typed-text';
+        const words = ["Khairin Nadjwani"];
+        let wordIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        let delay = 2000;
+
+        const cursor = document.createElement('span');
+        cursor.className = 'typing-cursor';
+        cursor.innerText = '|';
+        typedTarget.parentNode.insertBefore(cursor, typedTarget.nextSibling);
+
+        const type = () => {
+          const currentWord = words[wordIndex];
+          if (isDeleting) {
+            typedTarget.innerText = currentWord.substring(0, charIndex - 1);
+            charIndex--;
+          } else {
+            typedTarget.innerText = currentWord.substring(0, charIndex + 1);
+            charIndex++;
+          }
+
+          let typeSpeed = isDeleting ? 60 : 120;
+
+          if (!isDeleting && charIndex === currentWord.length) {
+            if (words.length === 1) {
+              // Stop loop and hide cursor blink after typing name
+              cursor.style.display = 'none';
+              return;
+            }
+            isDeleting = true;
+            typeSpeed = delay;
+          } else if (isDeleting && charIndex === 0) {
+            isDeleting = false;
+            wordIndex = (wordIndex + 1) % words.length;
+            typeSpeed = 400;
+          }
+
+          setTimeout(type, typeSpeed);
+        };
+        setTimeout(type, 1000);
+      }
+
+      // 3. Float Particles in Hero
+      const heroSec = document.getElementById('hero');
+      if (heroSec) {
+        const particlesContainer = document.createElement('div');
+        particlesContainer.className = 'hero-particles';
+        heroSec.appendChild(particlesContainer);
+
+        for (let i = 0; i < 15; i++) {
+          const particle = document.createElement('div');
+          particle.className = 'hero-particle';
+          const size = Math.random() * 8 + 4;
+          particle.style.width = size + 'px';
+          particle.style.height = size + 'px';
+          particle.style.left = Math.random() * 100 + '%';
+          particle.style.animationDelay = Math.random() * 8 + 's';
+          particle.style.animationDuration = Math.random() * 10 + 10 + 's';
+          particlesContainer.appendChild(particle);
+        }
+      }
+
+      // 4. Scroll Reveal trigger using IntersectionObserver
+      const reveals = document.querySelectorAll('.reveal-on-scroll');
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            if (entry.target.classList.contains('about-section')) {
+              triggerCounters();
+            }
+            if (entry.target.classList.contains('skills-section')) {
+              triggerSkillBars();
+            }
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+
+      reveals.forEach(rev => revealObserver.observe(rev));
+
+      // Observe Timeline Items for Scroll Reveal
+      const timelineItems = document.querySelectorAll('.timeline-item');
+      const timelineObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.15 });
+
+      timelineItems.forEach(item => timelineObserver.observe(item));
+
+      // 5. Stats Counter Animation
+      let countersActive = false;
+      const triggerCounters = () => {
+        if (countersActive) return;
+        countersActive = true;
+
+        const countElements = document.querySelectorAll('.stat-count');
+        countElements.forEach(el => {
+          const target = parseFloat(el.getAttribute('data-target'));
+          const isFloat = el.getAttribute('data-target').includes('.');
+          const duration = 2000;
+          const startTime = performance.now();
+
+          const updateCount = (currentTime) => {
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+            const easeProgress = 1 - Math.pow(1 - progress, 3);
+            const currentVal = easeProgress * target;
+
+            if (isFloat) {
+              el.innerText = currentVal.toFixed(2);
+            } else {
+              el.innerText = Math.floor(currentVal);
+            }
+
+            if (progress < 1) {
+              requestAnimationFrame(updateCount);
+            } else {
+              el.innerText = isFloat ? target.toFixed(2) : target;
+            }
+          };
+          requestAnimationFrame(updateCount);
+        });
+      };
+
+      // 6. Skill Bars Animation
+      const triggerSkillBars = () => {
+        const skillBars = document.querySelectorAll('.skills-section .skill-bar');
+        skillBars.forEach(bar => {
+          const w = bar.getAttribute('data-width');
+          bar.style.setProperty('width', w, 'important');
+        });
+      };
+
+      const tabBtns = document.querySelectorAll('.tab-btn');
+      tabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          setTimeout(triggerSkillBars, 100);
+        });
+      });
+
+      // 7. Workstation Tab Switching
+      const workstationTabs = document.querySelectorAll('.workstation-tab');
+      const fileContents = document.querySelectorAll('.file-content');
+      const langIndicator = document.getElementById('workstation-lang-indicator');
+
+      workstationTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const file = tab.getAttribute('data-file');
+
+          workstationTabs.forEach(t => t.classList.remove('active'));
+          fileContents.forEach(c => c.classList.remove('active'));
+
+          tab.classList.add('active');
+          document.getElementById(`file-${file}`).classList.add('active');
+
+          if (file === 'profile') {
+            langIndicator.innerText = 'JSON';
+          } else if (file === 'skills') {
+            langIndicator.innerText = 'JS';
+          } else if (file === 'terminal') {
+            langIndicator.innerText = 'BASH';
+            setTimeout(() => {
+              document.getElementById('terminal-input').focus();
+            }, 50);
+          }
+        });
+      });
+
+      // 8. Simulated Terminal Command Processor
+      const terminalInput = document.getElementById('terminal-input');
+      const terminalOutput = document.getElementById('terminal-output');
+      const terminalWindow = document.getElementById('terminal-window-container');
+
+      if (terminalInput && terminalOutput) {
+        terminalWindow.addEventListener('click', () => {
+          terminalInput.focus();
+        });
+
+        terminalInput.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter') {
+            const inputVal = terminalInput.value.trim();
+            terminalInput.value = '';
+            if (inputVal) {
+              processCommand(inputVal);
+            }
+          }
+        });
+
+        function processCommand(cmd) {
+          const userLine = document.createElement('div');
+          userLine.className = 'terminal-line';
+          userLine.innerHTML = `<span class="terminal-prompt">khairin@uitm:~$</span> <span class="text-white">${escapeHtml(cmd)}</span>`;
+          terminalOutput.appendChild(userLine);
+
+          const args = cmd.toLowerCase().split(' ');
+          const command = args[0];
+
+          const outputDiv = document.createElement('div');
+          outputDiv.className = 'terminal-line-output';
+
+          switch (command) {
+            case 'help':
+              outputDiv.innerHTML = `
+                <div class="text-accent" style="color: var(--accent-primary); font-weight: bold;">Available Commands:</div>
+                <div style="margin-left: 10px;">
+                  <div><strong style="color: #ffffff;">about</strong>       - Display biographical overview</div>
+                  <div><strong style="color: #ffffff;">skills</strong>      - Print interactive skill matrix</div>
+                  <div><strong style="color: #ffffff;">education</strong>   - List academic degrees and institutions</div>
+                  <div><strong style="color: #ffffff;">experience</strong>  - Show professional internship training details</div>
+                  <div><strong style="color: #ffffff;">projects</strong>    - Display list of relevant completed projects</div>
+                  <div><strong style="color: #ffffff;">clear</strong>       - Clear terminal window history</div>
+                </div>
+              `;
+              break;
+            case 'about':
+              outputDiv.innerHTML = `
+                <div style="color: #ffffff;"><strong>Khairin Nadjwani Binti Kamal</strong> (22 years old)</div>
+                <div class="text-muted" style="margin-top:4px; color: var(--text-muted);">Bachelor of Information Science (Hons.) - Systems Management at UiTM Kelantan. Seeking a 24-week internship placement from Sept 2026 to Feb 2027. Expert in planning database systems and building beautiful interactive web layouts.</div>
+              `;
+              break;
+            case 'skills':
+              outputDiv.innerHTML = `
+                <div class="text-accent" style="color: var(--accent-primary); font-weight: bold;">Khairin's Skill Matrix:</div>
+                <div style="margin-top: 6px; font-family: monospace; color: #ffffff;">
+                  <div>HTML/CSS:   [====================] 95%</div>
+                  <div>Figma:      [==================--] 90%</div>
+                  <div>MySQL:      [==================--] 88%</div>
+                  <div>PHP:        [=================---] 85%</div>
+                  <div>C++:        [===============-----] 78%</div>
+                  <div>Java:       [===============-----] 75%</div>
+                </div>
+              `;
+              break;
+            case 'education':
+              outputDiv.innerHTML = `
+                <div style="color: #ffffff;"><strong>Academic Background:</strong></div>
+                <div style="margin-top: 6px; margin-left: 10px; color: #ffffff;">
+                  <div><span style="color: var(--accent-primary);">â– </span> <strong>Bachelor of Info Science (Hons.) Systems Mgmt</strong></div>
+                  <div class="text-muted" style="color: var(--text-muted); margin-left: 14px;">UiTM Kelantan | March 2025 - Present | CGPA: 3.85</div>
+                  <div style="margin-top: 4px;"><span style="color: var(--accent-primary);">â– </span> <strong>Diploma in Information Management</strong></div>
+                  <div class="text-muted" style="color: var(--text-muted); margin-left: 14px;">UiTM Segamat | Oct 2022 - Feb 2025 | CGPA: 3.52</div>
+                </div>
+              `;
+              break;
+            case 'experience':
+              outputDiv.innerHTML = `
+                <div style="color: #ffffff;"><strong>Professional Training:</strong></div>
+                <div style="margin-top: 6px; margin-left: 10px; color: #ffffff;">
+                  <div><strong>Internship Trainee</strong> @ P10 Holdings Sdn. Bhd.</div>
+                  <div class="text-muted" style="color: var(--text-muted); margin-left: 14px;">Aug 2024 - Sept 2024 | Puchong, Selangor</div>
+                  <div class="text-muted" style="color: var(--text-muted); margin-left: 14px;">- Developed and assisted in creating inventory management systems</div>
+                  <div class="text-muted" style="color: var(--text-muted); margin-left: 14px;">- Provided support for Social Media Marketing in BFSI sector</div>
+                </div>
+              `;
+              break;
+            case 'projects':
+              outputDiv.innerHTML = `
+                <div style="color: #ffffff;"><strong>Major Projects Summary:</strong></div>
+                <div style="margin-top: 6px; margin-left: 10px; color: #ffffff;">
+                  <div>1. <strong>HR Management System (Ferrari Project)</strong> - PHP, MySQL, Java</div>
+                  <div>2. <strong>Machino Rewards & Inventory System</strong> - PHP, MySQL, HTML/CSS</div>
+                  <div>3. <strong>Velvet Venity Desktop Stock System</strong> - Java, PHP, MySQL</div>
+                  <div>4. <strong>SunwayGo Campus Navigation UX/UI</strong> - Figma UI Prototypes</div>
+                  <div>5. <strong>Traveler Demographic Insights</strong> - Power BI dashboard analytics</div>
+                </div>
+              `;
+              break;
+            case 'clear':
+              terminalOutput.innerHTML = '';
+              return;
+            default:
+              outputDiv.innerHTML = `<span style="color: #ff5c7c;">sh: command not found: ${escapeHtml(cmd)}. Type 'help' for options.</span>`;
+          }
+
+          terminalOutput.appendChild(outputDiv);
+          const spacing = document.createElement('div');
+          spacing.innerHTML = '&nbsp;';
+          terminalOutput.appendChild(spacing);
+          terminalWindow.scrollTop = terminalWindow.scrollHeight;
+        }
+
+        function escapeHtml(text) {
+          const map = {
+            '&': '&amp;',
+            '<': '&lt;',
+            '>': '&gt;',
+            '"': '&quot;',
+            "'": '&#039;'
+          };
+          return text.replace(/[&<>"']/g, function (m) { return map[m]; });
+        }
+      }
+
+      // 9. Back to Top Smooth Scroll
+      const backToTopBtn = document.getElementById('back-to-top-btn');
+      if (backToTopBtn) {
+        window.addEventListener('scroll', () => {
+          if (window.scrollY > 400) {
+            backToTopBtn.classList.add('active');
+          } else {
+            backToTopBtn.classList.remove('active');
+          }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+          window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+          });
+        });
+      }
+
+      // 10. Footer CV Modal View Trigger
+      const footerViewCvBtn = document.getElementById('footer-view-cv');
+      const cvModalElement = document.getElementById('cv-modal');
+      if (footerViewCvBtn && cvModalElement) {
+        footerViewCvBtn.addEventListener('click', () => {
+          cvModalElement.classList.add('active');
+          cvModalElement.setAttribute('aria-hidden', 'false');
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>
